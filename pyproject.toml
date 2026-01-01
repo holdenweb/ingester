@@ -1,0 +1,21 @@
+[project]
+name = "ingester"
+version = "0.2"
+description = "Ingester of dropped files (eventually)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mongoengine>=0.29.1",
+    "pymupdf>=1.26.6",
+    "pypdf>=6.4.0",
+    "pyqt6>=6.10.0",
+    "python-magic>=0.4.27",
+    "xxhash>=3.6.0",
+]
+
+[tool.setuptools]
+py-modules = ["ingest"] # dash, not underscore
+
+[project.scripts]
+ingest = "ingest:main"
+
